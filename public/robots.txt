@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /logos/
+Allow: /instaflow/
+Allow: /assets/
+Allow: /og-default.png
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.svg
+Allow: /*.webp
+
+Sitemap: https://smartseyali.com/sitemap.xml
+Host: https://smartseyali.com
